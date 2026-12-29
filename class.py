@@ -132,3 +132,7 @@ for i in range(1,11):
     print(i)
     sleep(2)
 '''
+
+import qrcode
+img = qrcode.make('www.amazom.in')
+img.save('amazon.png')
