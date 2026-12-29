@@ -69,6 +69,8 @@ while attempts < limit:
         print("Wrong guess, try again!")
 '''
 
+'''
+
 import random
 key = random.randint(1,20)
 limit = 3
@@ -90,3 +92,43 @@ while attempts < limit:
         print("Answer :", key)
     else :
         print("Wrong guess, try again!")
+
+
+'''
+
+
+# Modules
+# a module is a python file which contains predefined reusable code
+# modules are imported and used
+# buit-in modules
+
+# import statements
+
+'''
+import math
+s = math.sqrt(100)   # here sqrt is not a built-in function because we are impoted but like print is built-in function
+print(s)
+'''
+
+'''
+from math import sqrt,factorial as fact
+print(sqrt(25))
+print(fact(5))
+ '''
+
+# from math import *    --> this will import evrything from math
+
+'''
+from math import *
+print(floor(7.4))
+print(ceil(8.2))
+'''
+# import datetime as dt
+# print(dt.datetime.now())
+
+'''
+from time import sleep
+for i in range(1,11):
+    print(i)
+    sleep(2)
+'''
