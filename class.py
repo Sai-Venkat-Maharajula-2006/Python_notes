@@ -133,6 +133,6 @@ for i in range(1,11):
     sleep(2)
 '''
 
-import qrcode
-img = qrcode.make('www.amazom.in')
-img.save('amazon.png')
+# import qrcode
+# img = qrcode.make('www.amazom.in')
+# img.save('amazon.png')
